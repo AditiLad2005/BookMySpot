@@ -1,0 +1,108 @@
+body {
+    background-color: rgb(183, 240, 210);
+    margin: 0; /* Remove default body margins */
+    padding: 0; /* Remove default body padding */
+    font-family: sans-serif; /* Set a basic font */
+    background: url("./images/red-ticket.jpg");
+background-size: cover;}
+
+
+.ticket-container {
+   
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Occupy the full viewport height */
+    width: 100vw; /* Occupy the full viewport width */
+}
+.ticket-body {
+   
+    padding: 10px;
+    font-size:16px;
+ 
+}
+.ticket-header {
+    background-color: #eb4747;
+    border-radius: 7px;
+    color: #f9f9f8;
+    padding: 4px;
+    border-bottom: 5px solid #000;
+    text-align: center;
+}
+
+
+.ticket-box {
+    width: 400px;
+    height: 550px;
+    background-color: #000000a5;
+    border: 2px solid #000;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    color: #f9f9f8;
+}
+.ticket-box table {
+    margin-bottom: 25px;
+    width: 100%;
+    border-collapse: collapse;
+}
+.ticket-box th, .ticket-box td {
+    border: 2px solid #020202;
+    padding: 10px;
+    text-align: left;
+}
+
+
+.ticket-box th {
+    background-color: #ffdfdf99;
+}
+/* Remove the :before and :after pseudo-elements for the "card-like" effect */
+
+
+.buffer-timer-container {
+    padding: 1px;
+    text-align: center;
+    margin-top: 1px;
+}
+
+
+#buffer-timer-message {
+    color: #f9f9f8;
+    text-align:center;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+
+h1 {
+    text-align: center;
+    font-size: 80px;
+    font-weight: bold;
+    color: rgb(159, 23, 23);
+}
+.ticket-footer {
+    background-color: #eb4747;
+    color: #fff;
+   
+    padding: 10px;
+    border: 1.5px solid #000;
+    text-align: center;
+    border-radius: 7px;
+}
+
+
+#pay-now-btn {
+    background-color: #ffffff;
+    color: #451313;
+    font-weight: 900;
+    padding: 10px 20px;
+    border: 2px solid #000;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+#pay-now-btn:hover {
+    background-color: #31af5b;
+}

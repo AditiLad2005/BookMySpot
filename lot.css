@@ -1,0 +1,148 @@
+body {
+    background-color: #000000db; /* Light blue background */
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    background: url("./images/lot.jpg");
+    
+background-size: cover;
+   
+}
+
+
+.parking-lot {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    height: 100vh;
+    position: relative;
+}
+
+
+.entry {
+    width: 100px;
+    height: 40px;
+    text-align: center;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin-left: 55px;
+    margin-right: 55px;
+    margin-top: 100px;
+    transform: translateY(-50%);
+    background: linear-gradient(135deg, #f81500f9, #bd5f5f);
+    border: none;
+    color: white;
+    font-size: 16px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: transform 0.3s, background 0.3s;
+}
+
+
+.entry {
+    left: 5; /* Position entry on the left */
+    margin-left: 55px;
+}
+
+
+.exit {
+    background: linear-gradient(135deg, #ff6f61, #ff8a80);
+    border: none;
+    color: white;
+    font-size: 16px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: transform 0.3s, background 0.3s;
+    right: 5; /* Position exit on the right */
+    margin-right: 55px;
+    background-color: #80d8ff; /* Exit background color */
+}
+
+
+.lots {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 100px;
+    row-gap: 150px;
+    column-gap: 50px;
+    max-width: 1200px; /* Max width for larger screens */
+    width: 100%;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+
+.lot {
+    background-color: #c8e6c9; /* Default green for available */
+    border: 2px solid #ffffff;
+    text-align: center;
+    font-size: 24px;
+    padding: 30px;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+
+.lot.available {
+    background: linear-gradient(135deg, #c8e6c9, #a5d6a7);
+}
+
+
+.lot.booked {
+    background: linear-gradient(135deg, #ff8a80, #ff6f61); /* Red for booked */
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+
+.lot:hover:not(.booked) {
+    transform: scale(1.08);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);/* Slightly enlarge the lot on hover */
+}
+
+
+.countdown {
+    font-size: 20px;
+    font-weight: bold;
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.entry:hover, .exit:hover {
+    background: linear-gradient(135deg, #ff8a80, #ff6f61);
+    transform: scale(1.05);
+}
+@media (max-width: 768px) {
+    .lots {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 480px) {
+    .lots {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+body {
+    animation: fadeIn 1s ease-in-out;
+}
+
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}

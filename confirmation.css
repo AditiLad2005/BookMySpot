@@ -1,0 +1,139 @@
+body {
+    background-color: #1c1c1e;
+    font-family: 'Poppins', sans-serif;
+    color: #f9f9f9;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+    background: url('./images/grey-ticket.png') no-repeat center center fixed;
+    background-size: cover;
+   
+}
+
+
+.countdown-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+
+.countdown {
+    position: relative;
+    width: 150px;
+    height: 150px;
+}
+
+
+.circle-bg {
+    fill: none;
+    stroke: #f3f3f3;
+    stroke-width: 8;
+}
+
+
+.progress {
+    fill: none;
+    stroke: #4caf50;
+    stroke-width: 8;
+    stroke-dasharray: 282; /* 2 * pi * r */
+    stroke-dashoffset: 282;
+    transition: stroke-dashoffset 0.5s linear;
+    transform: rotate(-90deg);
+    transform-origin: 50% 50%;
+}
+
+
+.timer-display {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 32px;
+    font-weight: bold;
+    color: #f9f9f9;
+}
+
+
+.question-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+
+
+.question-box {
+    background-color: #2d2d30;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    text-align: center;
+    max-width: 400px;
+}
+
+
+.question-box h3 {
+    color: #f9f9f9;
+    margin-bottom: 20px;
+}
+
+
+.button-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.cancel-btn, .yes-btn {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+
+.cancel-btn {
+    background-color: #ff5252;
+    color: #fff;
+}
+
+
+.yes-btn {
+    background-color: #4caf50;
+    color: #fff;
+}
+
+
+.cancel-btn:hover {
+    background-color: #ff7979;
+}
+
+
+.yes-btn:hover {
+    background-color: #66bb6a;
+}
+
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+}
+
+
+.yes-btn, .cancel-btn {
+    animation: pulse 2s infinite;
+}
+
+
